@@ -1,0 +1,71 @@
+/* Vintage Vinyl privacy — matches studio palette, readable prose */
+:root {
+  --cypress-deep: #0f2419;
+  --cypress: #1a3d2e;
+  --lantern-glow: #f5c56a;
+  --cream: #f5efe4;
+  --text-secondary: #c9baa4;
+  --font-display: "Fraunces", "Georgia", serif;
+  --font-body: "Source Sans 3", system-ui, sans-serif;
+}
+
+body {
+  font-family: var(--font-body);
+  max-width: 42rem;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 3rem;
+  line-height: 1.65;
+  color: var(--cream);
+  background: var(--cypress-deep);
+  background-image: radial-gradient(ellipse 100% 60% at 50% 0%, rgba(245, 197, 106, 0.1), transparent 50%);
+}
+
+a {
+  color: var(--lantern-glow);
+}
+
+h1 {
+  font-family: var(--font-display);
+  color: var(--lantern-glow);
+  font-size: 1.75rem;
+  margin-bottom: 0.25rem;
+}
+
+.meta {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  margin-bottom: 1.5rem;
+}
+
+h2 {
+  font-family: var(--font-display);
+  color: var(--cream);
+  font-size: 1.1rem;
+  margin-top: 1.75rem;
+}
+
+ul {
+  padding-left: 1.25rem;
+}
+
+li {
+  margin: 0.35rem 0;
+}
+
+.back-link {
+  display: inline-block;
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+
+code {
+  font-size: 0.9em;
+  background: rgba(26, 61, 46, 0.8);
+  padding: 0.1em 0.35em;
+  border-radius: 4px;
+}
